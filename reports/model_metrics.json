@@ -1,0 +1,352 @@
+{
+  "best_model": "Complement Naive Bayes",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.8141,
+      "macro_f1": 0.7683,
+      "roc_auc": 0.8775,
+      "precision_fake": 0.5944,
+      "recall_fake": 0.7556,
+      "f1_fake": 0.6654,
+      "precision_real": 0.9132,
+      "recall_real": 0.833,
+      "f1_real": 0.8713,
+      "politifact_accuracy": 0.7523,
+      "politifact_recall_fake": 0.7204,
+      "gossipcop_accuracy": 0.8172,
+      "gossipcop_recall_fake": 0.7588,
+      "real_threshold": 0.5,
+      "confusion_matrix": [
+        [
+          844,
+          273
+        ],
+        [
+          576,
+          2873
+        ]
+      ],
+      "train_time_sec": 1.9
+    },
+    "Complement Naive Bayes": {
+      "accuracy": 0.818,
+      "macro_f1": 0.771,
+      "roc_auc": 0.8763,
+      "precision_fake": 0.6036,
+      "recall_fake": 0.7457,
+      "f1_fake": 0.6672,
+      "precision_real": 0.9109,
+      "recall_real": 0.8414,
+      "f1_real": 0.8748,
+      "politifact_accuracy": 0.7523,
+      "politifact_recall_fake": 0.7527,
+      "gossipcop_accuracy": 0.8213,
+      "gossipcop_recall_fake": 0.7451,
+      "real_threshold": 0.5,
+      "confusion_matrix": [
+        [
+          833,
+          284
+        ],
+        [
+          547,
+          2902
+        ]
+      ],
+      "train_time_sec": 2.29
+    },
+    "Random Forest": {
+      "accuracy": 0.8044,
+      "macro_f1": 0.7281,
+      "roc_auc": 0.8271,
+      "precision_fake": 0.6087,
+      "recall_fake": 0.5613,
+      "f1_fake": 0.5841,
+      "precision_real": 0.8614,
+      "recall_real": 0.8832,
+      "f1_real": 0.8722,
+      "politifact_accuracy": 0.7156,
+      "politifact_recall_fake": 0.4194,
+      "gossipcop_accuracy": 0.8089,
+      "gossipcop_recall_fake": 0.5742,
+      "real_threshold": 0.49,
+      "confusion_matrix": [
+        [
+          627,
+          490
+        ],
+        [
+          403,
+          3046
+        ]
+      ],
+      "train_time_sec": 19.39
+    },
+    "Decision Tree": {
+      "accuracy": 0.7946,
+      "macro_f1": 0.7064,
+      "roc_auc": 0.703,
+      "precision_fake": 0.5945,
+      "recall_fake": 0.504,
+      "f1_fake": 0.5455,
+      "precision_real": 0.8469,
+      "recall_real": 0.8887,
+      "f1_real": 0.8673,
+      "politifact_accuracy": 0.6606,
+      "politifact_recall_fake": 0.3441,
+      "gossipcop_accuracy": 0.8013,
+      "gossipcop_recall_fake": 0.5186,
+      "real_threshold": 0.4,
+      "confusion_matrix": [
+        [
+          563,
+          554
+        ],
+        [
+          384,
+          3065
+        ]
+      ],
+      "train_time_sec": 13.11
+    },
+    "XGBoost": {
+      "accuracy": 0.7886,
+      "macro_f1": 0.7211,
+      "roc_auc": 0.8009,
+      "precision_fake": 0.5632,
+      "recall_fake": 0.6061,
+      "f1_fake": 0.5839,
+      "precision_real": 0.8692,
+      "recall_real": 0.8477,
+      "f1_real": 0.8583,
+      "politifact_accuracy": 0.6512,
+      "politifact_recall_fake": 0.3472,
+      "gossipcop_accuracy": 0.7954,
+      "gossipcop_recall_fake": 0.6239,
+      "real_threshold": 0.5,
+      "confusion_matrix": [
+        [
+          677,
+          440
+        ],
+        [
+          525,
+          2923
+        ]
+      ],
+      "train_time_sec": 7.62,
+      "split_method": "StratifiedGroupKFold (5-fold, fold 1)"
+    }
+  },
+  "top_terms": {
+    "fake_indicators": [
+      {
+        "term": "trump",
+        "weight": -5.5663
+      },
+      {
+        "term": "illeg",
+        "weight": -4.2427
+      },
+      {
+        "term": "report",
+        "weight": -3.6695
+      },
+      {
+        "term": "celebr react",
+        "weight": -3.6311
+      },
+      {
+        "term": "break",
+        "weight": -3.5051
+      },
+      {
+        "term": "brad",
+        "weight": -3.3957
+      },
+      {
+        "term": "ban",
+        "weight": -3.3547
+      },
+      {
+        "term": "pattinson",
+        "weight": -3.2305
+      },
+      {
+        "term": "muslim",
+        "weight": -3.1989
+      },
+      {
+        "term": "kany",
+        "weight": -3.1031
+      },
+      {
+        "term": "beg",
+        "weight": -3.0913
+      },
+      {
+        "term": "caitlyn",
+        "weight": -3.0546
+      },
+      {
+        "term": "rumor",
+        "weight": -3.0067
+      },
+      {
+        "term": "nasa",
+        "weight": -2.9468
+      },
+      {
+        "term": "write",
+        "weight": -2.9003
+      }
+    ],
+    "real_indicators": [
+      {
+        "term": "season",
+        "weight": 4.965
+      },
+      {
+        "term": "transcript",
+        "weight": 4.4564
+      },
+      {
+        "term": "award",
+        "weight": 4.4489
+      },
+      {
+        "term": "remark",
+        "weight": 3.4551
+      },
+      {
+        "term": "birthday",
+        "weight": 3.2958
+      },
+      {
+        "term": "reveal",
+        "weight": 3.2561
+      },
+      {
+        "term": "tax",
+        "weight": 3.2237
+      },
+      {
+        "term": "tv",
+        "weight": 3.2092
+      },
+      {
+        "term": "debat",
+        "weight": 3.1025
+      },
+      {
+        "term": "bachelor",
+        "weight": 3.0933
+      },
+      {
+        "term": "best",
+        "weight": 3.0478
+      },
+      {
+        "term": "star",
+        "weight": 3.0359
+      },
+      {
+        "term": "2018",
+        "weight": 2.9948
+      },
+      {
+        "term": "watch",
+        "weight": 2.9848
+      },
+      {
+        "term": "total",
+        "weight": 2.9632
+      }
+    ]
+  },
+  "dataset_summary": {
+    "total_records": 22826,
+    "train_records": 18260,
+    "test_records": 4566,
+    "fake_count": 5585,
+    "real_count": 17241,
+    "avg_word_count": 11.2,
+    "median_word_count": 11,
+    "source_breakdown": [
+      {
+        "source": "GossipCop",
+        "fake": 5157,
+        "real": 16622,
+        "total": 21779
+      },
+      {
+        "source": "PolitiFact",
+        "fake": 428,
+        "real": 619,
+        "total": 1047
+      }
+    ]
+  },
+  "test_samples": [
+    {
+      "title": "Spicer: \u201cTrump Has The Legal Right To Cancel SCOTUS Because They Serve At His Pleasure\u201d",
+      "true_label": "Fake",
+      "source": "PolitiFact"
+    },
+    {
+      "title": "New Jersey Police Chief Says Black People \u2018Have No Value\u2019 And Should All Be Executed",
+      "true_label": "Fake",
+      "source": "PolitiFact"
+    },
+    {
+      "title": "Libtard Hero Al Franken Forced To Resign In Disgrace",
+      "true_label": "Fake",
+      "source": "PolitiFact"
+    },
+    {
+      "title": "Ivanka Trump: Father feels 'vindicated' after Comey hearing",
+      "true_label": "Real",
+      "source": "PolitiFact"
+    },
+    {
+      "title": "Before leaving governor\u2019s office in 2006, Mitt Romney\u2019s staff eliminated e-mail records",
+      "true_label": "Real",
+      "source": "PolitiFact"
+    },
+    {
+      "title": "WATCH FULL Ted Cruz presser on new deal with Kasich (UPDATE: PART TWO ADDED)",
+      "true_label": "Real",
+      "source": "PolitiFact"
+    },
+    {
+      "title": "Amber Rose Asked Club Not To Play Songs By Her Exes",
+      "true_label": "Fake",
+      "source": "GossipCop"
+    },
+    {
+      "title": "Leah Remini Says Scientology Accused Her of 'Ruining' Tom Cruise's Wedding with Her 'Horrible Behavior'",
+      "true_label": "Fake",
+      "source": "GossipCop"
+    },
+    {
+      "title": "Sarah Jessica Parker with Andy Cohen & family for Chocolate Factory",
+      "true_label": "Fake",
+      "source": "GossipCop"
+    },
+    {
+      "title": "BTS Opens Up About Their Hope to Spread Mental Health Awareness: Every Day Is Stressful for Our Generation",
+      "true_label": "Real",
+      "source": "GossipCop"
+    },
+    {
+      "title": "Beyonce and Jay Z Relationship Timeline",
+      "true_label": "Real",
+      "source": "GossipCop"
+    },
+    {
+      "title": "Aubrey O'Day shares lingerie snaps amid Trump Jr. divorce drama",
+      "true_label": "Real",
+      "source": "GossipCop"
+    }
+  ]
+}
